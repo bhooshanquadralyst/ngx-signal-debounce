@@ -1,13 +1,27 @@
 {
   "name": "ngx-signal-debounce",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "A lightweight, zero-dependency Angular utility to debounce and throttle Signals cleanly (Zoneless compatible).",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
-  "files": ["dist"],
-  "scripts": { "build": "tsc" },
-  "keywords": ["angular", "signals", "debounce", "throttle", "zoneless", "ngx", "typescript"],
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "build": "tsc"
+  },
+  "keywords": [
+    "angular",
+    "signals",
+    "debounce",
+    "throttle",
+    "zoneless",
+    "ngx",
+    "typescript"
+  ],
   "author": "Bhooshan Pandre <bhooshanpandre200@gmail.com>",
   "license": "MIT",
-  "peerDependencies": { "@angular/core": ">=17.0.0" }
+  "peerDependencies": {
+    "@angular/core": ">=17.0.0"
+  }
 }
