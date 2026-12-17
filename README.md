@@ -27,4 +27,4 @@ export class SearchComponent {
 ```
 
 ## Author
-Built by **[Bhooshan Pandre](https://web.app)** · [GitHub](https://github.com) · [LinkedIn](https://linkedin.com)
+Built by **[Bhooshan Pandre](https://bhooshan-pandre.web.app/)** · [GitHub](https://github.com/bhooshanquadralyst) · [LinkedIn](https://www.linkedin.com/in/bhooshan-pandre-10793b237/)
